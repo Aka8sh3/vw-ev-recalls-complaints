@@ -1,0 +1,14 @@
+﻿Country,Authority,Link,Notes
+USA,NHTSA,https://www.nhtsa.gov/recalls,Search by VIN or campaign no. (e.g. 26V630)
+Canada,Transport Canada,https://recalls-rappels.canada.ca/en,Search 'Volkswagen ID.4'
+Germany,Kraftfahrt-Bundesamt (KBA),https://www.kba-online.de/gpsg/startseite.html,"Search by KBA reference (e.g. 16271R, 17137R)"
+United Kingdom,DVSA,https://www.check-vehicle-recalls.service.gov.uk/,Registration-number check
+Netherlands,RDW,https://terugroepacties.rdw.nl/,Kenteken check
+EU,Safety Gate (RAPEX),https://ec.europa.eu/safety-gate-alerts/screen/webReport,EU-wide alerts
+Australia,Vehicle Recalls (DITRDCA),https://www.vehiclerecalls.gov.au/,e.g. REC-006370
+Japan,MLIT,https://www.mlit.go.jp/jidosha/carinf/rcl/index.html,Japanese recall filings (外-xxxx)
+South Korea,MOLIT Car Recall Center,https://www.car.go.kr/,VIN check
+China,SAMR Defective Product Administrative Center,https://www.dpac.org.cn/,No ID. model recall found in searches
+Brazil,Ministério da Justiça - Recall,https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/recall,No Brazil campaign confirmed
+Norway,Statens vegvesen / Harald A. Moller (importer),https://www.vegvesen.no/,Search 'tilbakekalling'; or ask a VW dealer with chassis no.
+Global,Volkswagen recall lookup (US),https://www.vw.com/en/owners-recalls.html,VW owner portal
